@@ -1,0 +1,12 @@
+server:
+  port: 8092
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/orderdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: orderuser
+    password: ChangeMe123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
